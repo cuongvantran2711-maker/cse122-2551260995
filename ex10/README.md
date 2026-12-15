@@ -48,5 +48,5 @@ Biểu mẫu là giao diện tĩnh nên không gửi dữ liệu đến máy ch�
 Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
 
 ## Tác giả
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+- Mã sinh viên: 2551260995
+- Họ và tên: Trần Văn Cương
