@@ -1,0 +1,126 @@
+/* Định dạng chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3fa;
+}
+
+/* Khung chính */
+.container {
+    display: flex;
+    width: 95%;
+    max-width: 1164px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Cột bên trái */
+.left {
+    width: 32.5%;
+    background: linear-gradient(#0b65bf, #043c77);
+    color: white;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+/* Ảnh đại diện */
+.avatar {
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    color: #0965c3;
+    border-radius: 50%;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 150px;
+    margin: 0 auto 15px;
+}
+
+.left h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.left p {
+    font-size: 18px;
+}
+
+/* Thông tin liên hệ */
+.contact {
+    text-align: left;
+    margin-top: 25px;
+}
+
+.contact p {
+    margin-bottom: 12px;
+}
+
+/* Cột bên phải */
+.right {
+    width: 67.5%;
+    padding: 35px 40px 40px;
+}
+
+/* Các mục nội dung */
+.section {
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    color: #0668c9;
+    font-size: 22px;
+    border-bottom: 3px solid #e3edfa;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.section p {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #222;
+}
+
+/* Kỹ năng */
+.skills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background-color: #e3f0ff;
+    color: #064888;
+    padding: 7px 19px;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+/* Liên kết */
+.section a {
+    color: #0068c9;
+    font-size: 19px;
+}
+
+.section a:hover {
+    color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+        padding: 25px;
+    }
+}
