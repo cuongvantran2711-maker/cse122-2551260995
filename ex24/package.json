@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex24-pricing-table",
+  "version": "1.0.0",
+  "description": "Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp với CSS Grid thuần",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>"
+}
