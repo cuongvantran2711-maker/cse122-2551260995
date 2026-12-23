@@ -1,0 +1,156 @@
+:root {
+  --color-page: #f3f5f9;
+  --color-calculator: #202938;
+  --color-screen: #111827;
+  --color-key: #374151;
+  --color-key-hover: #4b5563;
+  --color-utility: #64748b;
+  --color-operator: #2563eb;
+  --color-operator-hover: #1d4ed8;
+  --color-equals: #16a34a;
+  --color-equals-hover: #15803d;
+  --color-text: #f9fafb;
+  --color-muted: #cbd5e1;
+  --shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-page);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px 16px;
+}
+
+.calculator {
+  width: min(100%, 360px);
+  padding: 22px;
+  border-radius: 18px;
+  background: var(--color-calculator);
+  box-shadow: var(--shadow);
+}
+
+.calculator__title {
+  margin: 0 0 18px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.calculator__screen {
+  display: flex;
+  min-height: 108px;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 14px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--color-screen);
+  text-align: right;
+}
+
+.calculator__previous {
+  min-height: 20px;
+  overflow-wrap: anywhere;
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.calculator__display {
+  display: block;
+  overflow-wrap: anywhere;
+  font-size: clamp(28px, 8vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.calculator__keys {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.key {
+  min-height: 58px;
+  border: 0;
+  border-radius: 10px;
+  color: var(--color-text);
+  background: var(--color-key);
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.key:hover {
+  background: var(--color-key-hover);
+}
+
+.key:active {
+  transform: scale(0.96);
+}
+
+.key:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 2px;
+}
+
+.key--utility {
+  background: var(--color-utility);
+}
+
+.key--operator {
+  background: var(--color-operator);
+}
+
+.key--operator:hover {
+  background: var(--color-operator-hover);
+}
+
+.key--equals {
+  background: var(--color-equals);
+}
+
+.key--equals:hover {
+  background: var(--color-equals-hover);
+}
+
+.calculator__hint {
+  margin: 16px 0 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 380px) {
+  .calculator {
+    padding: 16px;
+  }
+
+  .calculator__keys {
+    gap: 8px;
+  }
+
+  .key {
+    min-height: 52px;
+  }
+}
