@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 21 – Hệ thống bài tập Lập trình Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="banner">
+    <img src="images/LogoTT.gif" alt="Logo Trung tâm Tin học" width="52" height="52">
+    <h1>Hệ thống bài tập Lập trình Web</h1>
+  </header>
+  <nav class="menu" aria-label="Chủ đề bài tập">
+    <a href="#html">Ngôn ngữ HTML</a>
+    <a href="#javascript">Ngôn ngữ JavaScript</a>
+    <a href="#objects">Các đối tượng trong JavaScript</a>
+    <a href="#css">CSS và bố cục hiện đại</a>
+  </nav>
+  <main class="main">
+    <section id="javascript">
+      <h2>Ngôn ngữ JavaScript</h2>
+      <p>Nhập một chuỗi và lần lượt thử ba cách xử lý sau.</p>
+      <article id="reverse">
+        <h3>Đảo chuỗi</h3>
+        <p>Đổi thứ tự các ký tự từ cuối về đầu. Ví dụ, “Web” trở thành “beW”.</p>
+      </article>
+      <article id="analyze">
+        <h3>Phân tích chuỗi</h3>
+        <p>Đếm số từ sau khi bỏ khoảng trắng thừa. “Lập trình Web” có 3 từ.</p>
+      </article>
+      <article id="replace">
+        <h3>Tìm và thay thế</h3>
+        <p>Thay “HTML” bằng “CSS” trong câu “Chào mừng bạn đến với HTML”.</p>
+      </article>
+    </section>
+    <section id="objects">
+      <h2>Các đối tượng trong JavaScript</h2>
+      <article>
+        <h3>Đối tượng Date</h3>
+        <p>Tạo đối tượng <code>new Date()</code> rồi dùng <code>getFullYear()</code> để hiển thị năm hiện tại.</p>
+      </article>
+    </section>
+    <section id="css">
+      <h2>CSS và bố cục hiện đại</h2>
+      <article>
+        <h3>Thực hành CSS Grid</h3>
+        <p>Chia trang thành bốn vùng gồm banner, menu, nội dung và quảng cáo. Thu nhỏ cửa sổ xuống 768 px hoặc thấp hơn để quan sát các vùng xếp thành một cột.</p>
+      </article>
+    </section>
+    <section id="html">
+      <h2>Bài tập HTML cơ bản</h2>
+      <ul>
+        <li><a href="#reverse">Đảo chuỗi</a></li>
+        <li><a href="#analyze">Phân tích chuỗi</a></li>
+        <li><a href="#replace">Tìm và thay thế</a></li>
+      </ul>
+      <article>
+        <p>Thiết kế trang web có nội dung như sau:</p>
+        <p class="sample">Trung Tâm Tin học – ĐH KHTN<br>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+      </article>
+    </section>
+  </main>
+  <aside class="qc" aria-label="Quảng cáo">
+    <a href="#html"><img src="images/Qcao01.gif" alt="Quảng cáo 1 – Thực hành HTML"></a>
+    <a href="#css"><img src="images/Qcao02.gif" alt="Quảng cáo 2 – Khám phá CSS Grid"></a>
+  </aside>
+</body>
+</html>

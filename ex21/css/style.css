@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 16px/1.4 Arial, sans-serif;
+  display: grid;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+}
+
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 22px;
+  background: #C62828 url("../images/Nen_banner.jpg") right center / cover no-repeat;
+  color: white;
+}
+
+h1 { margin: 0; font-size: 22px; }
+.menu {
+  grid-area: menu;
+  padding-top: 12px;
+  background: linear-gradient(#C62828, #8E0000);
+}
+
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: -3px; }
+.menu a {
+  display: block;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: white;
+  border-bottom: 1px solid #ffffff35;
+}
+.menu a:hover, .menu a:focus-visible { background: #800000; }
+
+.main { grid-area: main; padding: 20px 22px; min-width: 0; }
+h2, h3 { color: #C62828; margin: 0 0 12px; }
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 26px;
+  padding: 10px 12px 10px 34px;
+  background: #ffe28a;
+  border-radius: 5px;
+  margin: 0 0 18px;
+}
+li a:hover { text-decoration: underline; }
+article {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.sample { text-align: center; }
+.qc {
+  grid-area: qc;
+  padding: 16px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.qc img { width: 100%; display: block; border-radius: 6px; }
+.qc a:hover { opacity: .85; }
+
+/* Chỉ hiện chủ đề đang chọn. Khi chưa chọn, mở bài HTML. */
+section:where(:not(#html)) { display: none; }
+section:target, section:has(article:target) { display: block; }
+section:target ~ #html, section:has(article:target) ~ #html { display: none; }
+article:target { background: #fff9e8; border-color: #d4a12a; }
+
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas: "banner" "menu" "main" "qc";
+  }
+  .banner, .main { padding: 16px; }
+  h1 { font-size: 19px; }
+  h2 { font-size: 21px; }
+  .menu { padding: 0; }
+  .qc { flex-direction: row; justify-content: center; padding: 16px; }
+  .qc a { max-width: 140px; min-width: 0; }
+}
