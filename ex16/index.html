@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm với khả năng lưu dữ liệu trên trình duyệt.">
+  <title>Quản lý việc cần làm</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <p class="app__eyebrow">KẾ HOẠCH CỦA BẠN</p>
+      <h1>Việc cần làm</h1>
+      <p class="app__subtitle">Ghi lại việc cần làm. Hoàn thành từng bước nhỏ mỗi ngày.</p>
+    </header>
+
+    <section class="todo-panel" aria-label="Danh sách việc cần làm">
+      <form class="todo-form" id="todo-form">
+        <label class="visually-hidden" for="todo-input">Nội dung công việc</label>
+        <input id="todo-input" name="task" type="text" maxlength="120"
+          placeholder="Bạn cần làm việc gì?" autocomplete="off" required>
+        <button class="button button--primary" type="submit">Thêm việc</button>
+      </form>
+      <p class="form-message" id="form-message" role="status"></p>
+
+      <div class="todo-toolbar">
+        <div class="todo-count" aria-live="polite">
+          <strong id="remaining-count">0</strong>
+          <span>việc chưa hoàn thành</span>
+        </div>
+        <button class="text-button" id="clear-completed" type="button" disabled>Xóa việc đã xong</button>
+      </div>
+
+      <nav class="filters" aria-label="Lọc công việc">
+        <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Tất cả</button>
+        <button class="filter" type="button" data-filter="active" aria-pressed="false">Chưa xong</button>
+        <button class="filter" type="button" data-filter="completed" aria-pressed="false">Đã xong</button>
+      </nav>
+
+      <ul class="todo-list" id="todo-list" aria-label="Các công việc"></ul>
+      <p class="empty-state" id="empty-state">Chưa có công việc nào. Hãy thêm việc đầu tiên của bạn!</p>
+    </section>
+
+    <p class="app__note">Danh sách được lưu trên trình duyệt của thiết bị này.</p>
+  </main>
+</body>
+</html>
