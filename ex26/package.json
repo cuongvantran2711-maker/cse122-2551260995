@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex26-club-registration-form",
+  "version": "1.0.0",
+  "description": "Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap 6 và JavaScript",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>"
+}
