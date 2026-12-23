@@ -1,0 +1,98 @@
+:root {
+    --background: #e8edf5;
+    --surface: #FFFFFF;
+    --clock-border: #252525;
+    --clock: #000000;
+    --text: #172033;
+    --accent: #c62828;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 12px;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-dong-ho {
+    max-width: 100%;
+    padding: 24px;
+    border-radius: 12px;
+    background: var(--surface);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: 24px;
+}
+
+.dong-ho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(2px, 1vw, 8px);
+    padding: 12px;
+    border: 4px solid var(--clock-border);
+    border-radius: 8px;
+    background: var(--clock);
+}
+
+.chu-so {
+    display: block;
+    width: clamp(27px, 8vw, 60px);
+    height: auto;
+}
+
+.dau-hai-cham {
+    display: block;
+    width: clamp(10px, 3vw, 22px);
+    height: auto;
+    animation: chop-nhay 1s steps(2, start) infinite;
+}
+
+.greeting-box {
+    margin-top: 18px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--surface);
+    border: 1px solid #d6deea;
+}
+
+.loi-chao {
+    margin: 0;
+    color: var(--accent);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+@keyframes chop-nhay {
+    to {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .dong-ho {
+        gap: 4px;
+    }
+
+    .chu-so,
+    .dau-hai-cham {
+        width: clamp(8px, 7vw, 38px);
+    }
+}
