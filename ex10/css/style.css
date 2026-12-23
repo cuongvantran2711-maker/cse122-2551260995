@@ -1,0 +1,170 @@
+:root {
+    --primary: #0f766e;
+    --text: #1e293b;
+    --label: #334155;
+    --surface: #FFFFFF;
+    --border: #cbd5e1;
+    --reset: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.5;
+    padding: 40px 15px;
+}
+
+/* Khung thẻ Form */
+.form-card {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: var(--surface);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Đầu thẻ Form */
+.form-card header {
+    background-color: var(--primary);
+    color: var(--surface);
+    padding: 20px 26px;
+}
+
+.form-card header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.form-card header p {
+    font-size: 14px;
+    opacity: 0.92;
+}
+
+/* Thân biểu mẫu */
+.form-content {
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Hàng 2 cột */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--label);
+}
+
+.field-group input,
+.field-group select,
+.field-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+    border-color: var(--primary);
+}
+
+/* Hộp kiểm */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--label);
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    cursor: pointer;
+}
+
+/* Cặp nút bấm */
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.button-group button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.button-group button:hover {
+    opacity: 0.9;
+}
+
+.submit-button {
+    background-color: var(--primary);
+    color: var(--surface);
+}
+
+.reset-button {
+    background-color: var(--reset);
+    color: var(--label);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .form-content {
+        padding: 20px 16px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+}
