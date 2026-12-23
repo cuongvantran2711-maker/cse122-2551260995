@@ -1,0 +1,95 @@
+:root {
+  --green: #2E7D32;
+  --yellow: #FFEB3B;
+  --dark-green: #1b5e20;
+  --border: #e0e6df;
+  --text: #222222;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: var(--text);
+  background-color: var(--white);
+  font: 16px/1.5 Arial, sans-serif;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+.page-header {
+  padding: 18px;
+  text-align: center;
+  background-color: var(--green);
+  color: var(--yellow);
+}
+
+h1 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.intro {
+  padding: 14px 24px;
+  color: var(--dark-green);
+  font-style: italic;
+  border-bottom: 1px solid var(--border);
+}
+
+.wonders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.wonder-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.wonder-card:hover {
+  border-color: var(--green);
+  transform: translateY(-2px);
+}
+
+.wonder-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  box-sizing: border-box;
+  object-fit: cover;
+  border-bottom: 3px solid var(--green);
+}
+
+.wonder-card h2 {
+  margin: 12px 14px 4px;
+  color: var(--dark-green);
+  font-size: 16px;
+}
+
+.wonder-card p {
+  margin: 0 14px 12px;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .wonders-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .wonders-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
