@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang danh lam thắng cảnh Việt Nam sử dụng Bootstrap 6 Card, Dialog và Accordion.">
+  <title>Danh lam thắng cảnh</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-1 py-7">
+  <main class="container">
+    <h2 class="text-center fg-danger fw-bold mb-7">Danh lam thắng cảnh</h2>
+
+    <section aria-label="Danh sách địa danh">
+      <div class="row g-7">
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              src="images/2-son-doong.jpg"
+              class="card-img-top"
+              width="700"
+              height="438"
+              decoding="async"
+              alt="Cửa hang và thảm thực vật bên trong Hang Sơn Đoòng, Quảng Bình">
+            <div class="card-body">
+              <h5 class="card-title">Hang Sơn Đoòng</h5>
+              <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+              <button
+                type="button"
+                class="btn-solid theme-danger mt-auto w-100"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Hang Sơn Đoòng"
+                data-info="Lịch trình gợi ý: 4 ngày 3 đêm khám phá hang động lớn nhất thế giới tại Quảng Bình cùng hướng dẫn viên chuyên nghiệp. Giá vé tham khảo: 72.000.000đ/người (đã bao gồm trang bị an toàn và hậu cần).">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              src="images/5-mekong.jpg"
+              class="card-img-top"
+              width="700"
+              height="438"
+              decoding="async"
+              alt="Cảnh chợ nổi trên sông nước Đồng bằng sông Cửu Long">
+            <div class="card-body">
+              <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+              <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+              <button
+                type="button"
+                class="btn-solid theme-danger mt-auto w-100"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Đồng bằng sông Cửu Long"
+                data-info="Lịch trình gợi ý: 2 ngày 1 đêm tham quan chợ nổi Cái Răng, miệt vườn trái cây và trải nghiệm đờn ca tài tử miền Tây. Giá vé tham khảo: 2.500.000đ/người.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              src="images/6-phong-nha.jpg"
+              class="card-img-top"
+              width="617"
+              height="324"
+              decoding="async"
+              alt="Thạch nhũ kỳ ảo bên trong Động Phong Nha, Quảng Bình">
+            <div class="card-body">
+              <h5 class="card-title">Động Phong Nha</h5>
+              <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+              <button
+                type="button"
+                class="btn-solid theme-danger mt-auto w-100"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Động Phong Nha"
+                data-info="Lịch trình gợi ý: 1 ngày đi thuyền ngược dòng sông Son khám phá hệ thống hang động và thạch nhũ kỳ ảo. Giá vé tham khảo: 550.000đ/người (chưa bao gồm lưu trú).">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-7" aria-label="Câu hỏi thường gặp">
+      <div class="accordion theme-primary shadow-sm" id="ac">
+        <details class="accordion-item" name="ac" open>
+          <summary class="accordion-header">
+            Kinh nghiệm du lịch
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 5 6 6 6-6"/>
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+          </div>
+        </details>
+
+        <details class="accordion-item" name="ac">
+          <summary class="accordion-header">
+            Chi phí dự kiến
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 5 6 6 6-6"/>
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+    <div class="dialog-header">
+      <h5 class="dialog-title" id="mdTitle">Thông tin địa danh</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
+    </div>
+    <div class="dialog-body" id="mdBody"></div>
+    <div class="dialog-footer">
+      <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Đóng</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module">
+    const detailDialog = document.getElementById('md');
+    const dialogTitle = document.getElementById('mdTitle');
+    const dialogBody = document.getElementById('mdBody');
+
+    function updateDialogContent(event) {
+      const triggerButton = event.relatedTarget;
+      if (!triggerButton) {
+        return;
+      }
+
+      dialogTitle.textContent = triggerButton.dataset.title || '';
+      dialogBody.textContent = triggerButton.dataset.info || '';
+    }
+
+    if (detailDialog && dialogTitle && dialogBody) {
+      detailDialog.addEventListener('show.bs.dialog', updateDialogContent);
+    }
+  </script>
+</body>
+</html>
