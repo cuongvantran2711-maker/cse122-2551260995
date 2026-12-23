@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background: #fffdf9;
+  font-family: "Times New Roman", Times, serif;
+  color: #201b16;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: #E65100;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.cot-bai p {
+  margin: 0;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.cot-bai p + p {
+  margin-top: 16px;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  margin-right: 6px;
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.cot-bai img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+aside {
+  margin-top: 28px;
+  padding: 16px 20px;
+  border: 2px solid #2E7D32;
+  border-radius: 8px;
+  background: #f4fbf4;
+}
+
+aside h2 {
+  margin: 0 0 8px;
+  color: #2E7D32;
+  font-size: 18px;
+  font-style: italic;
+}
+
+aside ul {
+  columns: 2;
+  column-gap: 24px;
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+aside li {
+  break-inside: avoid;
+}
+
+@media (max-width: 600px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  aside ul {
+    columns: 1;
+  }
+}
