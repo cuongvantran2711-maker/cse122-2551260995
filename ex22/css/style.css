@@ -1,0 +1,81 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --nut: #ffffff;
+  --speed: .3s;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 960px;
+  padding: 28px 16px;
+  font: 14px/1.5 Arial, sans-serif;
+  background-color: var(--nen);
+  color: var(--chu);
+}
+body, .the, h2, .cong-gat {
+  transition: background-color var(--speed), color var(--speed), border-color var(--speed);
+}
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+h1 { margin: 0; font-size: 24px; }
+.cong-gat {
+  flex: none;
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 16px;
+  background-color: var(--vien);
+  cursor: pointer;
+}
+.cong-gat::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  background-color: var(--nut);
+  border-radius: 50%;
+  transition: transform var(--speed);
+}
+.toi .cong-gat { background-color: var(--nhan); }
+.toi .cong-gat::before { transform: translateX(32px); }
+.cong-gat:focus-visible { outline: 3px solid var(--nhan); outline-offset: 4px; }
+.the {
+  padding: 16px 20px;
+  margin-bottom: 14px;
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  background-color: var(--the);
+}
+h2 { font-size: 16px; color: var(--nhan); margin: 0 0 6px; }
+p { margin: 0; }
+footer { font-size: 13px; opacity: .85; }
+
+@media (max-width: 480px) {
+  h1 { font-size: 20px; }
+  .the { padding: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --speed: 0s; }
+}
