@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex27-travel-card-dialog-accordion",
+  "version": "1.0.0",
+  "description": "Bài 27: Trang danh lam thắng cảnh với Bootstrap 6 Card, Dialog và Accordion",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>"
+}
