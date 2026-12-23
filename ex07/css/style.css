@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  background: #ececec;
+  color: #1c1c1c;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.promo-card {
+  width: 100%;
+  max-width: 1160px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+.promo-header {
+  text-align: center;
+}
+
+.promo-header h1 {
+  background: #b21e2b;
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1.2;
+  padding: 17px 20px;
+  letter-spacing: 0.3px;
+}
+
+.promo-tagline {
+  background: #f9d8dd;
+  color: #b21e2b;
+  font-size: 19px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 7px 20px;
+}
+
+.promo-content {
+  display: flex;
+  align-items: stretch;
+  min-height: 660px;
+  padding: 34px 24px 46px 18px;
+}
+
+.promo-left {
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-right: 60px;
+}
+
+.promo-right {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+}
+
+.rules-box {
+  flex: 1 1 auto;
+  min-width: 0;
+  border-left: 1px solid #cccccc;
+  padding-left: 22px;
+}
+
+.section-title {
+  color: #b21e2b;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-title::before {
+  content: "\25A1";
+  font-size: 15px;
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+
+.section-title + .bullet-list + .section-title {
+  margin-top: 22px;
+}
+
+.bullet-list {
+  list-style: none;
+  padding-left: 6px;
+  margin-bottom: 4px;
+}
+
+.bullet-list li {
+  position: relative;
+  padding-left: 15px;
+  font-size: 17px;
+  line-height: 1.55;
+  margin-bottom: 6px;
+}
+
+.bullet-list li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+  color: #1c1c1c;
+}
+
+.product-img {
+  flex: 0 0 245px;
+  width: 245px;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 16px;
+  }
+
+  .promo-header h1 {
+    font-size: 22px;
+    padding: 14px 16px;
+  }
+
+  .promo-tagline {
+    font-size: 15px;
+  }
+
+  .promo-content {
+    flex-direction: column;
+    min-height: 0;
+    padding: 24px 20px 32px;
+    gap: 32px;
+  }
+
+  .promo-left {
+    order: 2;
+    padding-right: 0;
+  }
+
+  .promo-right {
+    order: 1;
+    flex-direction: column;
+  }
+
+  .rules-box {
+    width: 100%;
+  }
+
+  .product-img {
+    flex: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
