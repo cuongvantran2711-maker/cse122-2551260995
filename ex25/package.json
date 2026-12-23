@@ -1,0 +1,10 @@
+{
+  "name": "cse122-ex25-travel-navbar-grid",
+  "version": "1.0.0",
+  "description": "Bài 25: Trang du lịch CSE.TLU Travel với Bootstrap 6 Navbar, Drawer và Grid 12 cột",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>"
+}
