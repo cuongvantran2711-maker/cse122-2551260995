@@ -1,0 +1,11 @@
+{
+  "name": "cse122-ex30-admin-dashboard",
+  "version": "1.0.0",
+  "description": "Bài 30: Bảng điều khiển quản trị Admin Dashboard với Bootstrap 6",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>",
+  "license": "MIT"
+}
