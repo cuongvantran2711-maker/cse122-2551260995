@@ -1,0 +1,112 @@
+:root {
+  --sidebar-width: 230px;
+  --progress-bar-height: 6px;
+  --focus-ring-color: #0d6efd;
+  --dialog-max-width: 440px;
+  --dark-page-bg: #0f172a;
+  --dark-card-bg: #1e293b;
+  --dark-card-header: #162032;
+  --dark-text: #e2e8f0;
+  --dark-muted: #94a3b8;
+  --dark-border: #334155;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+}
+
+main.col {
+  min-width: 0;
+}
+
+.progress {
+  --bs-progress-height: var(--progress-bar-height);
+}
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.dashboard-dialog {
+  width: min(92vw, var(--dialog-max-width));
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.dashboard-dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.55);
+}
+
+.nav-link:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus-ring-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+
+  main.col {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .list-group-item {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-page-bg);
+    color: var(--dark-text);
+  }
+
+  .card {
+    background-color: var(--dark-card-bg);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+
+  .card-header.bg-white {
+    background-color: var(--dark-card-header);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+
+  .list-group-item {
+    background-color: var(--dark-card-bg);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+
+  .fg-3 {
+    color: var(--dark-muted);
+  }
+
+  .dashboard-dialog {
+    background-color: var(--dark-card-bg);
+    color: var(--dark-text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
