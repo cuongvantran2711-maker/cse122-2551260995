@@ -1,0 +1,78 @@
+:root {
+  --page-max-width: 960px;
+  --focus-ring-color: #0d6efd;
+  --card-transition: transform 0.2s ease, box-shadow 0.2s ease;
+  --dark-page-bg: #0f172a;
+  --dark-card-bg: #1e293b;
+  --dark-text: #e2e8f0;
+  --dark-border: #334155;
+  --dark-table-stripe: #253349;
+}
+
+.container {
+  max-width: var(--page-max-width);
+}
+
+.card {
+  min-width: 0;
+  transition: var(--card-transition);
+}
+
+.table {
+  min-width: 580px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.page-link:focus-visible {
+  outline: 3px solid var(--focus-ring-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+  .card-body {
+    padding: 1rem;
+  }
+
+  .pagination .page-link {
+    padding: 0.4rem 0.65rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body.bg-1 {
+    background-color: var(--dark-page-bg);
+    color: var(--dark-text);
+  }
+
+  .card {
+    background-color: var(--dark-card-bg);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+
+  .table {
+    --bs-table-color: var(--dark-text);
+    --bs-table-bg: var(--dark-card-bg);
+    --bs-table-striped-bg: var(--dark-table-stripe);
+    --bs-table-striped-color: var(--dark-text);
+    --bs-table-border-color: var(--dark-border);
+  }
+
+  .page-link {
+    background-color: var(--dark-card-bg);
+    border-color: var(--dark-border);
+    color: var(--dark-text);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
