@@ -1,0 +1,11 @@
+{
+  "name": "cse122-ex29-student-table-pagination",
+  "version": "1.0.0",
+  "description": "Bài 29: Bảng dữ liệu sinh viên và Phân trang với Bootstrap 6",
+  "private": true,
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Trần Văn Cương <2551260995>",
+  "license": "MIT"
+}
